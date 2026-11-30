@@ -651,7 +651,10 @@
       <div class="ffield"><label>Last name</label><input type="text" name="last_name" required placeholder="Smith"></div>
     </div>
     <div class="ffield"><label>Business name</label><input type="text" name="business_name" required placeholder="Smith Auto Repair"></div>
-    <div class="ffield"><label>Email</label><input type="email" name="email" required placeholder="john@smithauto.com"></div>
+    <div class="frow">
+      <div class="ffield"><label>Email</label><input type="email" name="email" required placeholder="john@smithauto.com"></div>
+      <div class="ffield"><label>Phone (for your demo call)</label><input type="tel" name="phone" required placeholder="(555) 123-4567"></div>
+    </div>
     <div class="frow">
       <div class="ffield"><label>Industry</label><select name="industry" required><option value="">Select your industry</option><option>Auto Repair / Collision</option><option>Auto Dealer</option><option>Home Services (HVAC, Plumbing, etc.)</option><option>Real Estate</option><option>Fitness / Wellness</option><option>Property Management</option><option>Medical / Dental</option><option>Law Firm</option><option>Other</option></select></div>
       <div class="ffield"><label>Plan you're interested in</label><select name="plan" id="planSel"><option value="">Not sure yet</option><option>After-Hours</option><option>Answer</option><option>Capture</option><option>Grow</option><option>Enterprise / Dealer Group</option></select></div>
@@ -659,7 +662,7 @@
     <div class="ffield"><label>Monthly call volume (estimate)</label><select name="call_volume"><option value="">Select range</option><option>Under 200 calls</option><option>200-500 calls</option><option>500-1,000 calls</option><option>1,000+ calls</option></select></div>
     <div class="ffield"><label>Anything else we should know?</label><textarea name="message" rows="3" placeholder="Tell us about your business..."></textarea></div>
     <button type="submit" class="btn btn-primary">Schedule my free demo</button>
-    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree DMI Flow may contact you by email about your request.</p>
+    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree DMI Flow may call or email you about your request. We won’t text this number — to get texts, opt in through the chat widget.</p>
     <p class="fnote" id="formMsg" role="status" aria-live="polite"></p>
   </form>
 </section>

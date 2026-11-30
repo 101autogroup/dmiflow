@@ -677,7 +677,10 @@
       <div class="ffield"><label>Last name</label><input type="text" name="last_name" required placeholder="Smith"></div>
     </div>
     <div class="ffield"><label>Dealership name</label><input type="text" name="business_name" required placeholder="Smith Motors"></div>
-    <div class="ffield"><label>Email</label><input type="email" name="email" required placeholder="john@smithmotors.com"></div>
+    <div class="frow">
+      <div class="ffield"><label>Email</label><input type="email" name="email" required placeholder="john@smithmotors.com"></div>
+      <div class="ffield"><label>Phone (for your demo call)</label><input type="tel" name="phone" required placeholder="(555) 123-4567"></div>
+    </div>
     <div class="frow">
       <div class="ffield"><label>Dealership type</label><select name="industry" required><option value="">Select one</option><option value="Auto Dealer - Used (Independent)">Used car dealer (independent)</option><option value="Auto Dealer - New (Franchise)">New car dealer (franchise)</option><option value="Auto Dealer - Buy Here Pay Here">Buy here, pay here</option><option value="Auto Dealer - Group (Multi-rooftop)">Dealer group / multi‑rooftop</option><option value="Auto Dealer - Other">Other (RV, powersports, wholesale)</option></select></div>
       <div class="ffield"><label>Plan you're interested in</label><select name="plan" id="planSel"><option value="">Not sure yet</option><option>After-Hours</option><option>Answer</option><option>Capture</option><option>Grow</option><option>Enterprise / Dealer Group</option></select></div>
@@ -685,7 +688,7 @@
     <div class="ffield"><label>Monthly calls to the store (estimate)</label><select name="call_volume"><option value="">Select range</option><option>Under 200 calls</option><option>200-500 calls</option><option>500-1,000 calls</option><option>1,000+ calls</option></select></div>
     <div class="ffield"><label>Anything else we should know?</label><textarea name="message" rows="3" placeholder="Rooftops, hours, how you handle after-hours calls today, your website platform..."></textarea></div>
     <button type="submit" class="btn btn-primary">Get my free dealer demo</button>
-    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree DMI Flow may contact you by email about your request.</p>
+    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree DMI Flow may call or email you about your request. We won’t text this number — to get texts, opt in through the chat widget.</p>
     <p class="fnote" id="formMsg" role="status" aria-live="polite"></p>
   </form>
 </section>

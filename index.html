@@ -661,8 +661,9 @@
     </div>
     <div class="ffield"><label>Monthly call volume (estimate)</label><select name="call_volume"><option value="">Select range</option><option>Under 200 calls</option><option>200-500 calls</option><option>500-1,000 calls</option><option>1,000+ calls</option></select></div>
     <div class="ffield"><label>Anything else we should know?</label><textarea name="message" rows="3" placeholder="Tell us about your business..."></textarea></div>
+    <label style="display:flex;gap:10px;align-items:flex-start;font-size:12px;color:var(--faint);margin-top:14px;margin-bottom:14px;line-height:1.45;cursor:pointer;text-align:left"><input type="checkbox" name="sms_consent" id="sms_consent" value="yes" style="margin-top:2px;flex-shrink:0;width:auto"><span>I agree to receive text messages from DMI Flow about my demo request, account setup, onboarding reminders and service updates at the phone number provided. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase. See our <a href="/privacy.html" style="color:var(--dim);text-decoration:underline">Privacy Policy</a> and <a href="/terms.html" style="color:var(--dim);text-decoration:underline">Terms</a>.</span></label>
     <button type="submit" class="btn btn-primary">Schedule my free demo</button>
-    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree to be contacted by DMI Flow by phone, text, or email about your request. See our <a href="/privacy.html" style="color:var(--dim);text-decoration:underline">Privacy Policy</a>.</p>
+    <p style="font-size:12px;color:var(--faint);margin-top:12px;text-align:center">By submitting, you agree DMI Flow may contact you by phone or email about your request.</p>
     <p class="fnote" id="formMsg" role="status" aria-live="polite"></p>
   </form>
 </section>
@@ -670,7 +671,7 @@
 <footer>
   <div class="wrap footin">
     <div class="brand" style="font-size:17px"><span class="livedot"></span>DMI&nbsp;Flow</div>
-    <div class="flinks"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/dealers/">Car Dealers</a><a href="#demo">Get a demo</a><a href="mailto:christian@autoshopreceptionist.com">Contact</a><a href="/privacy.html">Privacy</a></div>
+    <div class="flinks"><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/dealers/">Car Dealers</a><a href="#demo">Get a demo</a><a href="mailto:christian@autoshopreceptionist.com">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div>
     <span>© 2026 DMI Flow · Lead recovery for local business.</span>
   </div>
 </footer>
@@ -782,6 +783,7 @@ document.querySelectorAll('.q button').forEach(function(b){b.addEventListener('c
     if(!form.checkValidity()){ form.reportValidity(); return; }
     var val=function(n){ var el=form.elements[n]; return el?el.value.trim():''; };
     var extra=[]; if(val('plan'))extra.push('Plan: '+val('plan')); if(val('industry'))extra.push('Industry: '+val('industry')); if(val('call_volume'))extra.push('Call volume: '+val('call_volume'));
+    var sc=form.elements['sms_consent']; extra.push('SMS consent: '+(sc&&sc.checked?'YES':'NO'));
     var notes=[val('message')].concat(extra).filter(Boolean).join(' | ');
     var payload={
       name:(val('first_name')+' '+val('last_name')).trim(),

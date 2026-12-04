@@ -52,6 +52,11 @@
   .navin{display:flex; align-items:center; justify-content:space-between; height:70px}
   .brand{display:flex; align-items:center; gap:11px; font-family:'Space Grotesk'; font-weight:700; font-size:20px; letter-spacing:-.01em}
   .brand .by{font-family:inherit; font-weight:500; font-size:.6em; letter-spacing:.02em; opacity:.6; margin-left:-3px; align-self:flex-end; padding-bottom:.25em}
+  .brandtext{display:flex; flex-direction:column; line-height:1.1}
+  .brandname{display:flex; align-items:baseline; gap:6px}
+  .brand .by{margin-left:0; padding-bottom:0}
+  .tagline{font-family:'JetBrains Mono',monospace; font-weight:500; font-size:10.5px; letter-spacing:.04em; opacity:.6; margin-top:3px; white-space:nowrap}
+  @media (max-width:520px){.tagline{font-size:9px; letter-spacing:.01em; white-space:normal; max-width:150px}}
   .livedot{width:9px; height:9px; border-radius:50%; background:var(--green); box-shadow:0 0 10px var(--green); animation:pulse 2.4s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 var(--greenglow),0 0 9px var(--green)}70%{box-shadow:0 0 0 8px transparent,0 0 9px var(--green)}100%{box-shadow:0 0 0 0 transparent,0 0 9px var(--green)}}
   .navlinks{display:flex; gap:30px; align-items:center; font-size:14.5px; color:var(--dim)}
@@ -805,7 +810,7 @@
 
 <nav>
   <div class="wrap navin">
-    <a href="/" class="brand"><span class="livedot"></span>Emily<small class="by">by DMI&nbsp;Flow</small></a>
+    <a href="/" class="brand"><span class="livedot"></span><span class="brandtext"><span class="brandname">Emily<small class="by">by DMI&nbsp;Flow</small></span><span class="tagline">Automating workflows that drive more income</span></span></a>
     <div class="navlinks">
       <a href="#how">What you get</a>
       <a href="#pricing">Pricing</a>
@@ -1130,7 +1135,7 @@
 
 <footer>
   <div class="wrap footin">
-    <a href="/" class="brand" style="font-size:17px"><span class="livedot"></span>Emily<small class="by">by DMI&nbsp;Flow</small></a>
+    <a href="/" class="brand" style="font-size:17px"><span class="livedot"></span><span class="brandtext"><span class="brandname">Emily<small class="by">by DMI&nbsp;Flow</small></span><span class="tagline">Automating workflows that drive more income</span></span></a>
     <div class="flinks"><a href="#how">What you get</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/dealers/">Car Dealers</a><a href="#demo">Get a demo</a><a href="mailto:contact@dmiflow.com">Contact</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a></div>
     <span>© 2026 Emily by DMI Flow · Every call answered + Buyer Radar for auto businesses · DMI Flow is a division of Joel DM Inc. · Oxnard, CA · <a href="mailto:contact@dmiflow.com">contact@dmiflow.com</a></span>
   </div>
